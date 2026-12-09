@@ -1,0 +1,227 @@
+// var a = 10
+// var a = 20
+// console.log(a)
+
+
+// Arrow function
+// const as=(a,b)=>
+// {
+//     console.log(a+b)
+// }
+// as(10,20)
+
+// normal function
+// function a(num1)
+// {
+//     console.log(num1)  
+// }
+// a(10)
+
+
+// function ashwin(num1)
+// {
+//    return 30
+// }
+// console.log(ashwin(20))
+
+// Map function
+// const ma = [10,20,30]
+
+// const f=ma.map((num)=>
+// {
+//     console.log(num)
+// })
+
+// const ma = [10,20,30]
+
+// const f=ma.map((num)=>
+// {
+//     console.log(num*2)
+// })
+
+
+// filter
+// const a = [10,20,30]
+
+// const f = a.filter((num)=> {
+//     var d = num == 10;
+//     return d
+// });
+// console.log(f);
+
+// const a = [10,20,10]
+
+// const f = a.filter((num)=> {
+//     var d = num == 10;
+//     return d
+// });
+// console.log(f);
+
+
+// Map - 
+// const a = [10,10,30]
+
+// const f = a.map((num)=> {
+//     var d = num == 10;
+//     return d
+// });
+// console.log(f);
+
+
+
+// find - checks only first match number 
+// const a = [10,20,10];
+
+// const f = a.find((num)=> {
+//     var d = num == 10;
+//     return d
+// });
+// console.log(f);
+
+
+// Task - 1
+// const ma = [1,1,2,3,3,4]
+// const a = ma.map((num)=> {
+//     return num*2;
+// });
+// const b = a.filter((num)=>{
+//     return num == 6;
+// });
+// const c = a.find((num)=>{
+//     return num == 6;
+// });
+
+// console.log(a);
+// console.log(b);
+// console.log(c);
+
+// const a = [10,20,30]
+// const[num,num1,num2] = a
+// console.log(num);
+// console.log(num1);
+// console.log(num2);
+
+
+// Synchronization - line by line execution
+// console.log("1")
+//   console.log("2")
+//     console.log("3")
+
+
+// // Asynchronization
+// console.log("1")
+//   setTimeout(()=>{
+//     console.log("2")
+//   },2000)
+//     console.log("3")
+
+
+// Promise
+const a = new Promise((resolve,reject)=>
+{
+    let r = true   // false - not success
+    if(r)  
+    {
+       resolve("success")
+    }
+    else {
+        reject("not success")
+    }
+})
+
+a.then((result)=>
+{
+    console.log(result)
+}).catch((err)=>{
+    console.log(err)
+})
+
+const a = new Promise((resolve,reject)=>
+{
+    let r = true   // false - not success
+    if(r)  
+    {
+       resolve("success")
+       setTimeout(()=>
+       {
+        console.log("hiii")    
+       },2000)
+    }
+    else {
+        reject("not success")
+    }
+})
+
+a.then((result)=>
+{
+    console.log(result)
+}).catch((err)=>{
+    console.log(err)
+})
+
+
+// finally
+
+const a = new Promise((resolve,reject)=>
+{
+    let r = true   // false - not success
+    if(r)  
+    {
+       resolve("success")
+       setTimeout(()=>
+       {
+        console.log("hiii")    
+       },2000)
+    }
+    else {
+        reject("not success")
+    }
+})
+
+a.then((result)=>
+{
+    console.log(result)
+}).catch((err)=>{
+    console.log(err)
+}).finally(()=>
+{
+    console.log("code completed")
+})
+
+// await
+const a = new Promise((resolve,reject)=>
+{
+    let r = true
+    if(r){
+        resolve("success");
+    } 
+    else {
+        reject("not success");
+    }
+});
+const display  = async() => {
+    try{
+        const result = await a;
+        console.log(result);
+        console.log("hii");
+    }
+
+    catch(err){
+        console.log(err);
+    }
+    finally{
+        console.log("code completed");
+    }
+};
+display();
+
+
+
+const a = [1,2,3,4]
+const b = [1,4,5,6]
+
+const c =[0,....a,...b]
+console.log(c)
+
+
+
